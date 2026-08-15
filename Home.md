@@ -1,0 +1,5 @@
+Welcome to the biography wiki!
+
+Kerry Zhu，Professor at Tongji University, Distinguished Member of CCF (China Computer Federation), and Editorial Board Member of the National Terminology for Computer Science and Technology. For nearly three decades, he has been engaged in the teaching and research of software engineering. He has received multiple provincial and ministerial Science and Technology Progress Awards, published more than twenty monographs and five translated books. His representative works include Software Engineering 3.0, Intelligent Software Engineering, Large Model-Driven Software Testing, Software Testing Methods and Techniques, End-to-End Software Testing, and Software Quality Assurance and Management.
+
+He previously served as Senior Director of QA at Cisco R&D Center (China) , Chair of the Industry Forum for IEEE ICST 2019, Program Committee Member for multiple IEEE international academic conferences, and a peer reviewer for the Journal of Software and Chinese Journal of Computers.
